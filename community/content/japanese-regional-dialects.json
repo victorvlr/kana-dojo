@@ -1,4 +1,11 @@
-[
+  {
+        "dialect": "〜けん",
+        "standardJapanese": "〜から",
+        "english": "because",
+        "region": "Kyushu",
+        "note": "Reason marker in Kyushu. (Set 1)"
+  }
+][
   {
     "dialect": "しばれる",
     "standardJapanese": "とても寒い",
